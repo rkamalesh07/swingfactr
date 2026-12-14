@@ -248,7 +248,6 @@ const FEATURES = [
   { label: 'Matchup',     href: '/matchup',  icon: '⊕', desc: 'Positional defensive profiles for every team. Projected output + historical head-to-head.' },
   { label: 'Compare',     href: '/compare',  icon: '↔', desc: 'Full head-to-head: season averages, L10 splits, consistency ratings, per-stat edges.' },
   { label: 'Profiles',    href: '/profiles', icon: '◈', desc: 'Radar chart + game log for 574 players. Sort by PTS, REB, AST, eFG%, 3P%, and more.' },
-  { label: 'Props Board', href: '/props',    icon: '◐', desc: 'Distribution-based predictions with Bayesian shrinkage and positional opponent defense.' },
 ]
 
 // ─── Main ─────────────────────────────────────────────────────────────────────

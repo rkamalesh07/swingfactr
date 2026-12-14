@@ -105,7 +105,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="nav-inner">
             <Link href="/" className="nav-logo">SWINGFACTR</Link>
             <div className="nav-primary">
-              <Link href="/props"    className="nav-link">Props</Link>
               <Link href="/insights" className="nav-link">Insights</Link>
               <Link href="/playoffs" className="nav-link">Playoffs</Link>
               <Link href="/profiles" className="nav-link">Profiles</Link>
