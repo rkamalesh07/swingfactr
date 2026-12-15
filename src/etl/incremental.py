@@ -72,6 +72,8 @@ def store_new_games(games: list[dict], season: str) -> list[tuple]:
     """Upsert new games into DB, return list of (game_id, home_team_id, away_team_id)."""
     with get_conn() as conn:
         with conn.cursor() as cur:
+            cur.execute("INSERT INTO seasons (season_id) VALUES (%s) ON CONFLICT DO NOTHING", (season,))
+            conn.commit()
             cur.execute("SELECT team_id, abbreviation FROM teams")
             abbr_to_id = {row[1]: row[0] for row in cur.fetchall()}
 
