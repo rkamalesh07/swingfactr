@@ -19,7 +19,7 @@ interface Game {
 export default function GamesPage() {
   const [games, setGames] = useState<Game[]>([])
   const [loading, setLoading] = useState(true)
-  const [season, setSeason] = useState('2026-27')
+  const [season, setSeason] = useState('2025-26')
   const [page, setPage] = useState(0)
   const [totalPages, setTotalPages] = useState(1)
   const [search, setSearch] = useState('')

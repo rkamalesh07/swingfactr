@@ -48,7 +48,7 @@ export default function TeamsPage() {
   const [form, setForm] = useState<FormRow[]>([])
   const [lineups, setLineups] = useState<LineupRow[]>([])
   const [loading, setLoading] = useState(true)
-  const [season, setSeason] = useState('2026-27')
+  const [season, setSeason] = useState('2025-26')
   const [sortDir, setSortDir] = useState<'desc' | 'asc'>('desc')
   const [minPoss, setMinPoss] = useState(50)
 
