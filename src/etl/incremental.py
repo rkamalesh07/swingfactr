@@ -43,7 +43,7 @@ def get_latest_game_date(season: str) -> date:
             if row and row[0]:
                 return row[0] if hasattr(row[0], 'year') else date.fromisoformat(str(row[0]))
     # Default: start of season
-    return date(2025, 10, 22) if season == "2025-26" else date(2024, 10, 22)
+    return {"2026-27": date(2026, 10, 19), "2025-26": date(2025, 10, 22)}.get(season, date(2024, 10, 22))
 
 
 def get_new_games(season: str, since: date) -> list[dict]:

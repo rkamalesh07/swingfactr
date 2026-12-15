@@ -20,7 +20,7 @@ TRAINING_SEASONS = [
 ]
 
 # Current live season — inference only (no outcomes yet during the season)
-CURRENT_SEASON = "2025-26"
+CURRENT_SEASON = "2026-27"
 
 # Clutch definition
 CLUTCH_TIME_REMAINING_SEC = 300   # last 5 minutes of 4th quarter

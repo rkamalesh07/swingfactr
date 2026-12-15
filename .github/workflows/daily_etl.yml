@@ -45,7 +45,7 @@ jobs:
       - name: Run incremental ETL
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
-        run: python -m src.etl.incremental --season 2025-26
+        run: python -m src.etl.incremental --season 2026-27
       - name: Backfill player game logs
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
