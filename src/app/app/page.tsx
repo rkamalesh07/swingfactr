@@ -150,8 +150,8 @@ function buildStories(overall: any, breakout: any): Story[] {
     })
   }
   stories.push({
-    tag: '2026 Offseason',
-    headline: 'First round underway. Bracket and odds updated after every game.',
+    tag: '2026–27 Season',
+    headline: 'Standings and playoff odds update after every game.',
     context: 'Playoff simulator updates as results come in.',
     link: '/playoffs', cta: 'See playoff picture',
   })

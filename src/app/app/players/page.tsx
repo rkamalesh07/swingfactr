@@ -18,7 +18,7 @@ export default function PlayersPage() {
   const [players, setPlayers] = useState<Player[]>([])
   const [teams, setTeams] = useState<string[]>([])
   const [loading, setLoading] = useState(true)
-  const [season, setSeason] = useState('2025-26')
+  const [season, setSeason] = useState('2026-27')
   const [team, setTeam] = useState('')
   const [minMinutes, setMinMinutes] = useState(300)
   const [sortDir, setSortDir] = useState<'desc' | 'asc'>('desc')
@@ -65,7 +65,7 @@ export default function PlayersPage() {
           padding: '6px 12px', fontSize: '12px', fontFamily: 'IBM Plex Mono, monospace', outline: 'none', cursor: 'pointer',
         }}>
           <option value="2024-25">2024-25</option>
-          <option value="2025-26">2025-26</option>
+          <option value="2026-27">2026-27</option><option value="2025-26">2025-26</option>
         </select>
 
         <select value={team} onChange={e => setTeam(e.target.value)} style={{

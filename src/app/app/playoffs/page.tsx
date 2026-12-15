@@ -394,7 +394,7 @@ export default function PlayoffsPage() {
       {/* Page header */}
       <div style={{ borderBottom: '1px solid #1f1f24', padding: '16px 28px' }}>
         <div style={{ fontSize: '9px', color: '#787672', letterSpacing: '0.15em',
-          marginBottom: '6px' }}>2025–26 NBA PLAYOFFS</div>
+          marginBottom: '6px' }}>2026–27 NBA PLAYOFFS</div>
         <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#e0e0e0', margin: 0,
           letterSpacing: '-0.01em' }}>Playoff Central</h1>
       </div>

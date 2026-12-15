@@ -126,7 +126,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <Link href="/about">About</Link>
               </div>
             </div>
-            <span className="nav-season">2025–26</span>
+            <span className="nav-season">2026–27</span>
           </div>
         </nav>
         <main>{children}</main>

@@ -43,7 +43,7 @@ export default function ComparePage() {
     <div style={{ minHeight:'100vh', background:'#0e0e12', color:'#888', fontFamily:MONO }}>
       <div style={{ borderBottom:'1px solid #0f0f0f', padding:'16px 28px' }}>
         <div style={{ fontSize:'9px', color:'#55534f', letterSpacing:'0.15em', marginBottom:'6px' }}>
-          HEAD-TO-HEAD · 2025–26
+          HEAD-TO-HEAD · 2026–27
         </div>
         <h1 style={{ fontSize:'22px', fontWeight:700, color:'#e0e0e0', margin:'0 0 4px' }}>Player vs Player</h1>
         <div style={{ fontFamily:MONO, fontSize:'10px', color:'#787672' }}>

@@ -343,7 +343,7 @@ export default function ProfilesPage() {
         display: 'flex', alignItems: 'center', gap: '16px' }}>
         <Link href="/" style={{ color: '#787672', textDecoration: 'none', fontSize: '11px' }}>← HOME</Link>
         <span style={{ color: '#55534f' }}>·</span>
-        <span style={{ color: '#787672', fontSize: '11px', letterSpacing: '0.1em' }}>PLAYER PROFILES · 2025–26</span>
+        <span style={{ color: '#787672', fontSize: '11px', letterSpacing: '0.1em' }}>PLAYER PROFILES · 2026–27</span>
         {!loading && <span style={{ color: '#55534f', fontSize: '11px' }}>{filtered.length} players</span>}
       </div>
 
@@ -429,7 +429,7 @@ export default function ProfilesPage() {
           </div>
         )}
         <div style={{ marginTop: '16px', fontSize: '9px', color: '#55534f' }}>
-          Min 5 games · 2025-26 regular season
+          Min 5 games · 2026-27 regular season
         </div>
       </div>
     </div>

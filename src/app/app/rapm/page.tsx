@@ -54,7 +54,7 @@ export default function RAPMPage() {
           background: '#111', border: '1px solid #222', color: '#888',
           padding: '6px 12px', fontSize: '12px', fontFamily: 'IBM Plex Mono, monospace', outline: 'none', cursor: 'pointer',
         }}>
-          <option value="2025-26">2025-26</option>
+          <option value="2026-27">2026-27</option><option value="2025-26">2025-26</option>
           <option value="2024-25">2024-25</option>
         </select>
 

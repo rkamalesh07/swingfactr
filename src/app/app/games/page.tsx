@@ -19,7 +19,7 @@ interface Game {
 export default function GamesPage() {
   const [games, setGames] = useState<Game[]>([])
   const [loading, setLoading] = useState(true)
-  const [season, setSeason] = useState('2025-26')
+  const [season, setSeason] = useState('2026-27')
   const [page, setPage] = useState(0)
   const [totalPages, setTotalPages] = useState(1)
   const [search, setSearch] = useState('')
@@ -72,7 +72,7 @@ export default function GamesPage() {
               padding: '6px 12px', fontSize: '12px', fontFamily: 'IBM Plex Mono, monospace',
               outline: 'none', cursor: 'pointer',
             }}>
-              <option value="2025-26">2025-26</option>
+              <option value="2026-27">2026-27</option><option value="2025-26">2025-26</option>
               <option value="2024-25">2024-25</option>
             </select>
           </div>

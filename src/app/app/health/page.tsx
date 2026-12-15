@@ -175,7 +175,7 @@ export default function HealthPage() {
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '28px', flexWrap: 'wrap', gap: '12px' }}>
         <div>
           <div style={{ fontFamily: 'IBM Plex Mono, monospace', fontSize: '10px', color: '#909090', letterSpacing: '0.12em', marginBottom: '6px' }}>
-            PIPELINE OBSERVABILITY · 2025–26 NBA
+            PIPELINE OBSERVABILITY · 2026–27 NBA
           </div>
           <h1 style={{ fontSize: '22px', fontWeight: 400, color: '#f0f0f0', marginBottom: '8px' }}>Data Health</h1>
         </div>
@@ -195,7 +195,7 @@ export default function HealthPage() {
       <div style={{ border: '1px solid #1a1a1a', padding: '16px 20px', marginBottom: '1px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '8px' }}>
           <span style={{ fontFamily: 'IBM Plex Mono, monospace', fontSize: '10px', color: '#909090', letterSpacing: '0.08em' }}>
-            2025–26 SEASON PROGRESS
+            2026–27 SEASON PROGRESS
           </span>
           <span style={{ fontFamily: 'IBM Plex Mono, monospace', fontSize: '10px', color: '#888' }}>
             {volume.games_completed} / 1,230 games · {seasonPct}%
