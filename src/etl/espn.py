@@ -95,14 +95,13 @@ def fetch_games_for_daterange(start: str, end: str) -> list[dict]:
             chunk_end = datetime(cursor.year + 1, 1, 1) - timedelta(days=1)
         else:
             chunk_end = datetime(cursor.year, cursor.month + 1, 1) - timedelta(days=1)
-        chunk_end = min(chunk_end, end_dt)
+        chunk_end = cursor
 
         chunk_start_str = cursor.strftime("%Y%m%d")
         chunk_end_str = chunk_end.strftime("%Y%m%d")
 
         data = get(f"{BASE}/scoreboard", params={
-            "dates": f"{chunk_start_str}-{chunk_end_str}",
-            "limit": 1000
+            "dates": chunk_start_str,
         })
         for event in data.get("events", []):
             game = parse_game_event(event)
